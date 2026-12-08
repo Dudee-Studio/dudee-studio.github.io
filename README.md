@@ -16,6 +16,11 @@ aktualisiert werden; sie wird nicht automatisch maschinell übersetzt.
 
 ## Apps und Games
 
+**Abgehakt ist derzeit ausgeblendet:** Hauptnavigation und Startseite (DE/EN) verlinken
+weder `/apps.html` noch Abgehakt. Alle Seiten (Apps, Produktseiten, Hilfe, `projekte.html`)
+bleiben unter ihrer direkten URL erreichbar; kein `noindex`. Zum Einblenden den Menüpunkt
+Apps und den Apps-Abschnitt der Startseite wiederherstellen.
+
 Die Hauptnavigation trennt `/apps.html` und `/games.html`. Unter Apps führt
 Abgehakt auf seine Produktseite `/apps/abgehakt.html` mit Beschreibung, Videos und
 Hilfe. Die englischen Gegenstücke liegen unter `/en/`. Die Hilfe zeigt die
